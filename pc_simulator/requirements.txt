@@ -1,0 +1,6 @@
+pybullet
+numpy
+trimesh
+pycollada
+fast-simplification
+scipy
